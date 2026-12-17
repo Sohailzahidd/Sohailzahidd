@@ -15,6 +15,16 @@ I build things that stay up. Learning in public, shipping small, and breaking st
 
 ---
 
+## Certifications
+
+<a href="https://aws.amazon.com/verification">
+  <img src="assets/aws-ccp.png" alt="AWS Certified Cloud Practitioner" width="400" />
+</a>
+
+**AWS Certified Cloud Practitioner** · issued nov 2026 · valid till nov 2029
+
+---
+
 ## What I've Been Building
 
 **90 days of devops + networking**
@@ -25,22 +35,6 @@ career guidance app powered by gemini. recommendations, skill gap analysis, and 
 
 **Social Media Automation**
 ai-driven content generation + workflow automation so posting doesn't eat my week.
-
----
-
-## Right Now
-
-- getting comfortable with docker + kubernetes
-- wiring up ci/cd pipelines
-- poking around aws
-- automating anything I do twice
-
-## Next Up
-
-- ship production-ready cloud projects
-- build end-to-end ci/cd pipelines
-- get deep on terraform / iac
-- contribute to open-source devops stuff
 
 ---
 
